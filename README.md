@@ -1,5 +1,7 @@
 # Choreszo
 
+[![CI](https://github.com/NieFajnyJan/Choreszo/actions/workflows/ci.yml/badge.svg)](https://github.com/NieFajnyJan/Choreszo/actions/workflows/ci.yml)
+
 A chores app for families, for iPhone. Parents set up the household's chores, everyone sees what is theirs today on their own iPhone, and ticking something off syncs to the whole family and gets a little celebration. All data lives in iCloud (CloudKit), so there is no server to run and no accounts to create.
 
 The app is meant for a small, invited group of families, not the App Store at large. That keeps scope down: no moderation, no analytics backend, no sign-up flow.
@@ -361,6 +363,12 @@ None right now. All earlier questions are answered in [Decisions so far](#decisi
 ### Running
 
 Open `Choreszo/Choreszo.xcodeproj`, select the `Choreszo` scheme and run. Tests run with ⌘U. To check Polish, edit the scheme and set **App Language** to Polish.
+
+### Continuous integration
+
+[`.github/workflows/ci.yml`](.github/workflows/ci.yml) builds the app and runs the tests on every push to `main` and every pull request, on GitHub's `macos-26` runner with **Xcode 26.5** and an **iPhone 17 Pro (iOS 26.5)** simulator. Warnings are treated as errors there, so a warning fails the build. If tests fail, the `.xcresult` bundle is attached to the run for download.
+
+When you upgrade Xcode locally, update `DEVELOPER_DIR` and the simulator `OS` in the workflow to match, using what the [runner image](https://github.com/actions/runner-images/blob/main/images/macos/macos-26-arm64-Readme.md) offers.
 
 ---
 
