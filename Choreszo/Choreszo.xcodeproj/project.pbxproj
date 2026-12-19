@@ -6,11 +6,27 @@
 	objectVersion = 77;
 	objects = {
 
+/* Begin PBXContainerItemProxy section */
+		E243BDEA8C63CF4C034EABB6 /* PBXContainerItemProxy */ = {
+			isa = PBXContainerItemProxy;
+			containerPortal = EFFBACC230CDEBEA0040B097 /* Project object */;
+			proxyType = 1;
+			remoteGlobalIDString = EFFBACC930CDEBEA0040B097;
+			remoteInfo = Choreszo;
+		};
+/* End PBXContainerItemProxy section */
+
 /* Begin PBXFileReference section */
+		13F47B0C094B9A18A0680914 /* ChoreszoTests.xctest */ = {isa = PBXFileReference; explicitFileType = wrapper.cfbundle; includeInIndex = 0; path = ChoreszoTests.xctest; sourceTree = BUILT_PRODUCTS_DIR; };
 		EFFBACCA30CDEBEA0040B097 /* Choreszo.app */ = {isa = PBXFileReference; explicitFileType = wrapper.application; includeInIndex = 0; path = Choreszo.app; sourceTree = BUILT_PRODUCTS_DIR; };
 /* End PBXFileReference section */
 
 /* Begin PBXFileSystemSynchronizedRootGroup section */
+		91305EFCBDB9AE8876E07EFD /* ChoreszoTests */ = {
+			isa = PBXFileSystemSynchronizedRootGroup;
+			path = ChoreszoTests;
+			sourceTree = "<group>";
+		};
 		EFFBACCC30CDEBEA0040B097 /* Choreszo */ = {
 			isa = PBXFileSystemSynchronizedRootGroup;
 			path = Choreszo;
@@ -19,6 +35,13 @@
 /* End PBXFileSystemSynchronizedRootGroup section */
 
 /* Begin PBXFrameworksBuildPhase section */
+		0DF670FFA3904F43C707CF17 /* Frameworks */ = {
+			isa = PBXFrameworksBuildPhase;
+			buildActionMask = 2147483647;
+			files = (
+			);
+			runOnlyForDeploymentPostprocessing = 0;
+		};
 		EFFBACC730CDEBEA0040B097 /* Frameworks */ = {
 			isa = PBXFrameworksBuildPhase;
 			buildActionMask = 2147483647;
@@ -33,6 +56,7 @@
 			isa = PBXGroup;
 			children = (
 				EFFBACCC30CDEBEA0040B097 /* Choreszo */,
+				91305EFCBDB9AE8876E07EFD /* ChoreszoTests */,
 				EFFBACCB30CDEBEA0040B097 /* Products */,
 			);
 			sourceTree = "<group>";
@@ -41,6 +65,7 @@
 			isa = PBXGroup;
 			children = (
 				EFFBACCA30CDEBEA0040B097 /* Choreszo.app */,
+				13F47B0C094B9A18A0680914 /* ChoreszoTests.xctest */,
 			);
 			name = Products;
 			sourceTree = "<group>";
@@ -48,6 +73,29 @@
 /* End PBXGroup section */
 
 /* Begin PBXNativeTarget section */
+		04A60013D2EF6BAE73260E16 /* ChoreszoTests */ = {
+			isa = PBXNativeTarget;
+			buildConfigurationList = CF20EC6E8AEF526225326B9A /* Build configuration list for PBXNativeTarget "ChoreszoTests" */;
+			buildPhases = (
+				7F398A3AA9D89FDE4DB6E075 /* Sources */,
+				0DF670FFA3904F43C707CF17 /* Frameworks */,
+				331299B3492E9112658143C1 /* Resources */,
+			);
+			buildRules = (
+			);
+			dependencies = (
+				7955DB451A9EA4475D977EF8 /* PBXTargetDependency */,
+			);
+			fileSystemSynchronizedGroups = (
+				91305EFCBDB9AE8876E07EFD /* ChoreszoTests */,
+			);
+			name = ChoreszoTests;
+			packageProductDependencies = (
+			);
+			productName = ChoreszoTests;
+			productReference = 13F47B0C094B9A18A0680914 /* ChoreszoTests.xctest */;
+			productType = "com.apple.product-type.bundle.unit-test";
+		};
 		EFFBACC930CDEBEA0040B097 /* Choreszo */ = {
 			isa = PBXNativeTarget;
 			buildConfigurationList = EFFBACD530CDEBEF0040B097 /* Build configuration list for PBXNativeTarget "Choreszo" */;
@@ -80,6 +128,10 @@
 				LastSwiftUpdateCheck = 2650;
 				LastUpgradeCheck = 2650;
 				TargetAttributes = {
+					04A60013D2EF6BAE73260E16 = {
+						CreatedOnToolsVersion = 26.5;
+						TestTargetID = EFFBACC930CDEBEA0040B097;
+					};
 					EFFBACC930CDEBEA0040B097 = {
 						CreatedOnToolsVersion = 26.5;
 					};
@@ -100,11 +152,19 @@
 			projectRoot = "";
 			targets = (
 				EFFBACC930CDEBEA0040B097 /* Choreszo */,
+				04A60013D2EF6BAE73260E16 /* ChoreszoTests */,
 			);
 		};
 /* End PBXProject section */
 
 /* Begin PBXResourcesBuildPhase section */
+		331299B3492E9112658143C1 /* Resources */ = {
+			isa = PBXResourcesBuildPhase;
+			buildActionMask = 2147483647;
+			files = (
+			);
+			runOnlyForDeploymentPostprocessing = 0;
+		};
 		EFFBACC830CDEBEA0040B097 /* Resources */ = {
 			isa = PBXResourcesBuildPhase;
 			buildActionMask = 2147483647;
@@ -115,6 +175,13 @@
 /* End PBXResourcesBuildPhase section */
 
 /* Begin PBXSourcesBuildPhase section */
+		7F398A3AA9D89FDE4DB6E075 /* Sources */ = {
+			isa = PBXSourcesBuildPhase;
+			buildActionMask = 2147483647;
+			files = (
+			);
+			runOnlyForDeploymentPostprocessing = 0;
+		};
 		EFFBACC630CDEBEA0040B097 /* Sources */ = {
 			isa = PBXSourcesBuildPhase;
 			buildActionMask = 2147483647;
@@ -124,7 +191,65 @@
 		};
 /* End PBXSourcesBuildPhase section */
 
+/* Begin PBXTargetDependency section */
+		7955DB451A9EA4475D977EF8 /* PBXTargetDependency */ = {
+			isa = PBXTargetDependency;
+			target = EFFBACC930CDEBEA0040B097 /* Choreszo */;
+			targetProxy = E243BDEA8C63CF4C034EABB6 /* PBXContainerItemProxy */;
+		};
+/* End PBXTargetDependency section */
+
 /* Begin XCBuildConfiguration section */
+		5FBB1D057910FD1CF7A83C2F /* Debug */ = {
+			isa = XCBuildConfiguration;
+			buildSettings = {
+				BUNDLE_LOADER = "$(TEST_HOST)";
+				CODE_SIGN_STYLE = Automatic;
+				CURRENT_PROJECT_VERSION = 1;
+				GENERATE_INFOPLIST_FILE = YES;
+				IPHONEOS_DEPLOYMENT_TARGET = 26.5;
+				MACOSX_DEPLOYMENT_TARGET = 26.5;
+				MARKETING_VERSION = 1.0;
+				PRODUCT_BUNDLE_IDENTIFIER = com.jan.ChoreszoTests;
+				PRODUCT_NAME = "$(TARGET_NAME)";
+				SDKROOT = auto;
+				STRING_CATALOG_GENERATE_SYMBOLS = NO;
+				SUPPORTED_PLATFORMS = "iphoneos iphonesimulator macosx xros xrsimulator";
+				SWIFT_APPROACHABLE_CONCURRENCY = YES;
+				SWIFT_EMIT_LOC_STRINGS = NO;
+				SWIFT_UPCOMING_FEATURE_MEMBER_IMPORT_VISIBILITY = YES;
+				SWIFT_VERSION = 6.0;
+				TARGETED_DEVICE_FAMILY = "1,2,7";
+				TEST_HOST = "$(BUILT_PRODUCTS_DIR)/Choreszo.app/$(BUNDLE_EXECUTABLE_FOLDER_PATH)/Choreszo";
+				XROS_DEPLOYMENT_TARGET = 26.5;
+			};
+			name = Debug;
+		};
+		E22018BD62DACDA1138DC53A /* Release */ = {
+			isa = XCBuildConfiguration;
+			buildSettings = {
+				BUNDLE_LOADER = "$(TEST_HOST)";
+				CODE_SIGN_STYLE = Automatic;
+				CURRENT_PROJECT_VERSION = 1;
+				GENERATE_INFOPLIST_FILE = YES;
+				IPHONEOS_DEPLOYMENT_TARGET = 26.5;
+				MACOSX_DEPLOYMENT_TARGET = 26.5;
+				MARKETING_VERSION = 1.0;
+				PRODUCT_BUNDLE_IDENTIFIER = com.jan.ChoreszoTests;
+				PRODUCT_NAME = "$(TARGET_NAME)";
+				SDKROOT = auto;
+				STRING_CATALOG_GENERATE_SYMBOLS = NO;
+				SUPPORTED_PLATFORMS = "iphoneos iphonesimulator macosx xros xrsimulator";
+				SWIFT_APPROACHABLE_CONCURRENCY = YES;
+				SWIFT_EMIT_LOC_STRINGS = NO;
+				SWIFT_UPCOMING_FEATURE_MEMBER_IMPORT_VISIBILITY = YES;
+				SWIFT_VERSION = 6.0;
+				TARGETED_DEVICE_FAMILY = "1,2,7";
+				TEST_HOST = "$(BUILT_PRODUCTS_DIR)/Choreszo.app/$(BUNDLE_EXECUTABLE_FOLDER_PATH)/Choreszo";
+				XROS_DEPLOYMENT_TARGET = 26.5;
+			};
+			name = Release;
+		};
 		EFFBACD330CDEBEF0040B097 /* Debug */ = {
 			isa = XCBuildConfiguration;
 			buildSettings = {
@@ -326,6 +451,15 @@
 /* End XCBuildConfiguration section */
 
 /* Begin XCConfigurationList section */
+		CF20EC6E8AEF526225326B9A /* Build configuration list for PBXNativeTarget "ChoreszoTests" */ = {
+			isa = XCConfigurationList;
+			buildConfigurations = (
+				5FBB1D057910FD1CF7A83C2F /* Debug */,
+				E22018BD62DACDA1138DC53A /* Release */,
+			);
+			defaultConfigurationIsVisible = 0;
+			defaultConfigurationName = Release;
+		};
 		EFFBACC530CDEBEA0040B097 /* Build configuration list for PBXProject "Choreszo" */ = {
 			isa = XCConfigurationList;
 			buildConfigurations = (
