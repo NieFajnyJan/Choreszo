@@ -245,7 +245,8 @@ Celebration "already shown" state is **local-only** (per device), not synced.
 ## App architecture
 
 - **SwiftUI** with the **Observation** framework (`@Observable`).
-- **Swift 6** language mode with strict concurrency. The project is currently on Swift 5 and should be bumped.
+- **Swift 6** language mode, so complete strict-concurrency checking is always on. The separate *Strict Concurrency Checking* build setting only applies to Swift 5 and is left unset.
+- **Default actor isolation: `MainActor`.** Code runs on the main actor unless it says otherwise, which suits a SwiftUI app and avoids a lot of `@MainActor` boilerplate. Pure logic in `Domain/` and background sync work in `Sync/` opt out explicitly (`nonisolated`, or their own actors). *Approachable Concurrency* is also on, the Xcode 26 default.
 - **Deployment target:** iOS 26.
 
 ```
